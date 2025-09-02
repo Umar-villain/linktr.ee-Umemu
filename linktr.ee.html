@@ -1,153 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LINKTREE</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LINKTREE</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"/>
 
-<style>
-body {
-    background: #020024;
-background: linear-gradient(0deg, rgba(2, 0, 36, 1) 0%, rgba(1, 1, 48, 1) 55%, rgba(0, 98, 117, 1) 100%);
-font-family: 'Poppins', sans-serif;
-}
+  <style>
+    body {
+      background: linear-gradient(0deg, rgba(2, 0, 36, 1) 0%, rgba(1, 1, 48, 1) 55%, rgba(0, 98, 117, 1) 100%);
+      font-family: 'Poppins', sans-serif;
+    }
 
-.container{
-width: 500px;
-height:1056px;
-background: #020024;
-background: linear-gradient(1deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 38%, rgba(0, 212, 255, 1) 100%);
-margin:auto;
-border-top-left-radius: 30px;
-border-top-right-radius: 30px;
-box-shadow: 20px 20px 50px rgba(0,0,0,0.5);
-}
+    .container {
+      width: 500px;
+      height:1056px;
+      background: linear-gradient(1deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 38%, rgba(0, 212, 255, 1) 100%);
+      margin: auto;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+      box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.5);
+      padding-bottom: 40px;
+    }
 
-.logoupluad {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-right: 10px;
-    padding-top: 10px;
-    padding-left: 10px;
-}
+    .logoupluad {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+    }
 
-.judul{
-    text-align: center;
-    padding-top: 20px;
-    color: white;
-}
+    .judul {
+      text-align: center;
+      padding-top: 20px;
+      color: white;
+    }
 
+    .pngmutu {
+      display: flex;
+      justify-content: center;
+      padding-top: 20px;
+    }
 
-.pngmutu {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: 20px;
-}
+    .kotak {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      color: white;
+      border: 2px solid white;
+      border-radius: 50px;
+      width: 450px;
+      margin: 30px auto;
+      cursor: pointer;
+      transition: box-shadow 0.3s ease;
+    }
 
+    .kotak:hover {
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+    }
 
-.kotak{
-color: white;
-text-align: center;
-border: 2px solid white;
-border-radius: 50px;
-width:450px;
-margin:auto;
-cursor: pointer;
-transition: background-color 0.3s ease, box-shadow 0.3s ease;
-}
+    .kotak img.icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 100%;
+      filter: brightness(0) invert(1);
+    }
 
-.kotak img{
-    float: left;
-    margin-left: 10px;
-    margin-top: 10px;
-    width: 50px;
-    height: 50px;
-    border-radius: 100%;
-    justify-content: space-between;
+    .kotak h3 {
+      flex: 1;
+      text-align: center;
+      margin: 0;
+      font-size: 18px;
+    }
 
-}
+    .kotak .dots img {
+      width: 20px;
+      height: 20px;
+      filter: brightness(0) invert(1);
+    }
 
-.dots{
-    float: right;
-    margin-right: 15px;
-    margin-bottom: 100px;
-    width: 20px;
-    height: 20px;
-}
+    a:link, a:visited {
+      color: white;
+      text-decoration: none;
+    }
 
-.kotak h3{
-  text-align: center;
-  padding-right: 50px;
-}
+    .logologo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 20px;
+      gap: 10px;
+    }
 
-
-
-
-
-.mkotak:hover {
-  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
-}
-
-a:link {
-  color: white;
-  background-color: transparent;
-  text-decoration: none;
-}
-
-.logologo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: 20px;
-    gap: 10px;
-}
-
-.logologo img:hover {
-    transform: scale(1.1);
-    transition: transform 0.3s ease;
-}
-</style>
+    .logologo img:hover {
+      transform: scale(1.1);
+      transition: transform 0.3s ease;
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
 
-    
-<div class="container">
-    <div class="logoupluad">
+        <div class="logoupluad">
         <a href="https://www.wikipedia.org/"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAaVBMVEX///8AAABNTU3p6em1tbVRUVGrq6vd3d3e3t77+/tXV1fa2trNzc0YGBgfHx81NTXw8PDExMRlZWW8vLyFhYUvLy92dnZERESdnZ1bW1vz8/NycnIPDw9tbW3l5eWwsLA8PDwpKSkjIyMVq0aKAAADqklEQVR4nO3da1PiQBCF4YkBuQoCooguqP//R64upWYmk0sn2z2c1Hm+sVSq5y0Fb5lZ54iIiIiIiIiIiIiIiIiIiIiIiIgq5JvRJk+9CEWTcfZlPEm9EC3n7Ns59VJ03Ga/blMvRkMxcJCJfuAAE8PAwSWWAweWGAscVGI8cECJVYGDSawOHEhiXeAgEusDB5DYFAif2BwIntgmEDqxXSBwYttA2MT2gaCJkkDIRFkgYKI0EC5RHgiW2CUQKjEWuNp7D/cr5MToR/A09x7OT8AfxWjgwt14j2/cAjYxGjhxpUI3AU2MBk5dpNBNIRMrAyOFkIlVn6IuWgj4ibqJrXhxeS5WGH+72aQLaHRXHRgvjCbepVp+s11kuT9/DY0XRj9Rd2mW38JjTWBVYSzxMcXiWxnXBFYWRhLH9ktvaR4udVF4srKw/FqcWy+8tYeawJrCUuKD7bIFljWBdYVh4tJy0TJPxXUG95TUFfqvxSe7BYvl1YH1hV7iVd9SNP3+mr+ahk/VF7rp94/Ed6Urr8vssP5c5fowKz3TUFhz5dW5z+9j/9xUWH0lihaF4FiIj4X4WIiPhfhYiI+F+FiIj4X4WIiPhfhYiI+F+FiIj4X4WIiPhfhYiI+F+FiIj4X4oArvN6ON+P6snoWdZnY0udzs/Cy8h7BX4fT531Vzk3PQfs8kG4mu61M4+rnO4By04rYY0d3KPQqLd1frb6gp7v0UbW7pUVjcirOSLVdu5K1Tsrmle6G/FUf22pDzt8VINrd0L+w+swt/W4xk60f3Qn+jivaGmnHnacFOZ5OZXXSf5m+okWyLQSn0N9RIvtCgFHobakTbYmAKixtqRNtiYAp/t8WUN9SozZTrNW12+DocYy/dFgNU+OmYH81nXvO0FDNZiD+ThfgzWYg/k4X4M1mIP5OF+DOHX+j/xmytPO1i7c3UPrxm603LlKdd+CO3ytOCQ3YszqwKztfSPp4nOHLuXXncl3d/pPaBdeGBRy/K85x7CSYumi/pZfYaDNzKf+8icQxe+Nmr+ukuf7LQw/KU6zgtw7O1suyPdmD8aERDBocqfiQN/NAPLNypkILJ/9i2b16Hmr1FYHjunCmjs+rKb3BWzI4bvGleiwq7m+Fm6+bVKFgbHuV2fEsQ+Kb73VMo/GZKn/ZPTSUH48CDdaBzueWHcZvmPMyFVeNW+yemasezfuT2bPsOU5YvdyMtu+VVn9ZKRERERERERERERERERERERERE/91fq2UnrlYpI/sAAAAASUVORK5CYII=" alt="Profile Picture"style="width:50px; height: 50px; border-radius: 100%; "></a>
         <a href="https://www.wikipedia.org/"><img src="https://t3.ftcdn.net/jpg/12/72/29/36/360_F_1272293651_wONF4xKYa8G9Zu1FrWqbM4M9RdfTF3Xx.jpg" alt="Profile Picture" style="width:50px; height: 50px; border-radius: 100%;"></a>
-    </div>
-    <div class="pngmutu">
-        <img src="https://ugc.production.linktr.ee/23a7578a-4824-40d9-992f-0936ac4ad891_Logo-SMK-MD.png?io=true&size=avatar-v3_0" style="width: 150px; height: 150px;">
-    </div>
-    <div class="judul">
-        <h2>SMK MUTU CIKAMPEK</h2>
-        <p3>Jl. Raya Parakan, Cikampek Utara, Kec. Kota Baru, 
-            <br>Kab.Karawang, Jawa Barat 41373</p3> </div>
-    <br>
-       <div class="kotak">
-         <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbBnYLrS3rP424LingFGVByyHfsmXhlpPwxMChHDQS2IfIYA/viewform">
-            <img src="https://www.svgrepo.com/show/521691/google-chrome.svg" alt="youtube">
-            <h3>Google form</h3>
-       </div>
-<br>
-         <div class="kotak">
-            <a href="https://www.tiktok.com/@smkmutucikampek">
-            <img src="https://www.svgrepo.com/show/473806/tiktok.svg" style="width: 40px;" alt="tiktok">
-            <a href="https://www.tiktok.com/@smkmutucikampek"><h3>Tiktok</h3></a>
-       </div>
+        </div>
 
-<br>
-        <div class="kotak">
-            <a href="https://www.instagram.com/smkmutucikampek/?hl=id">
-            <img src="https://www.svgrepo.com/show/520798/instagram.svg" alt="instagram">
-            <h3>Instagram</h3>
-       </div>
-<br>
-</body> 
+    <div class="pngmutu">
+      <img src="https://ugc.production.linktr.ee/23a7578a-4824-40d9-992f-0936ac4ad891_Logo-SMK-MD.png?io=true&size=avatar-v3_0" style="width: 150px; height: 150px;" alt="Logo SMK Mutu" />
+    </div>
+
+    <div class="judul">
+      <h2>SMK MUTU CIKAMPEK</h2>
+      <p>Jl. Raya Parakan, Cikampek Utara, Kec. Kota Baru,<br>Kab. Karawang, Jawa Barat 41373</p>
+    </div>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbBnYLrS3rP424LingFGVByyHfsmXhlpPwxMChHDQS2IfIYA/viewform" target="_blank">
+      <div class="kotak">
+        <img src="https://www.svgrepo.com/show/521691/google-chrome.svg" alt="Google Form" class="icon" />
+        <h3>Google Form</h3>
+      </div>
+    </a>
+
+    <a href="https://www.tiktok.com/@smkmutucikampek" target="_blank">
+      <div class="kotak">
+        <img src="https://www.svgrepo.com/show/473806/tiktok.svg" alt="Tiktok" class="icon" />
+        <h3>Tiktok</h3>
+        <div class="dots">
+          <img src="https://www.svgrepo.com/show/335222/ellipsis-vertical.svg" alt="More" />
+        </div>
+      </div>
+    </a>
+
+    <a href="https://www.instagram.com/smkmutucikampek/?hl=id" target="_blank">
+      <div class="kotak">
+        <img src="https://www.svgrepo.com/show/520798/instagram.svg" alt="Instagram" class="icon" />
+        <h3>Instagram</h3>
+        <div class="dots">
+          <img src="https://www.svgrepo.com/show/335222/ellipsis-vertical.svg" alt="More" />
+        </div>
+      </div>
+    </a>
+
+  </div>
+</body>
 </html>
